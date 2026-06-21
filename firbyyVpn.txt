@@ -1,0 +1,5 @@
+vless://92f9910a-b471-4268-9858-2d4a30d69f57@2.26.151.138:443?type=tcp&security=reality&pbk=rTBU14mXvNbVEmoyUqZRGidZotWf7dgq-DpuaiQTnVc&sni=www.apple.com&fp=chrome&sid=a1b2c3d4e5f6#🇺🇸Apple-443
+
+vless://92f9910a-b471-4268-9858-2d4a30d69f57@2.26.151.138:8443?type=tcp&security=reality&pbk=rTBU14mXvNbVEmoyUqZRGidZotWf7dgq-DpuaiQTnVc&sni=sberbank.ru&fp=chrome&sid=d4c3b2a1#🇷🇺Sber-8443
+
+vless://92f9910a-b471-4268-9858-2d4a30d69f57@2.26.151.138:2053?type=tcp&security=reality&pbk=rTBU14mXvNbVEmoyUqZRGidZotWf7dgq-DpuaiQTnVc&sni=sberbank.ru&fp=chrome&sid=11223344#🇷🇺Sber-2053
